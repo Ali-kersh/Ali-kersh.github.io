@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علي كرش | الموقع الشخصي</title>
+<meta name="description" content="الموقع الشخصي وملف الأعمال الخاص بعلي كرش">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf8f4; --card:#ffffff; --line:#e7e2d9;
+    --text:#2b3038; --muted:#6b7280; --accent:#4a9a8f; --accent2:#7b84c8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Tajawal',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:800;font-size:20px;color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:15px;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+
+  .hero{padding:90px 0 70px;text-align:center}
+  .badge{display:inline-block;padding:4px 14px;border:1px solid var(--line);border-radius:999px;color:var(--accent);font-size:14px;margin-bottom:22px}
+  .hero h1{font-size:clamp(34px,7vw,56px);font-weight:800;line-height:1.3}
+  .hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);max-width:560px;margin:18px auto 32px;font-size:18px}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{padding:12px 26px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.2s}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn:hover{transform:translateY(-2px)}
+
+  section{padding:60px 0}
+  h2{font-size:28px;margin-bottom:28px;font-weight:800}
+  h2::after{content:"";display:block;width:48px;height:4px;border-radius:4px;background:var(--accent);margin-top:8px}
+
+  .about p{color:var(--muted);font-size:17px;max-width:700px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .skills span{padding:6px 16px;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:15px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.25s}
+  .card{box-shadow:0 2px 10px rgba(60,50,30,.05)}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 8px 24px rgba(60,50,30,.09)}
+  .card .tag{font-size:13px;color:var(--accent2)}
+  .card h3{margin:6px 0 8px;font-size:20px}
+  .card p{color:var(--muted);font-size:15px}
+  .card a.more{display:inline-block;margin-top:14px;color:var(--accent);font-size:15px;font-weight:700}
+
+  .contact{text-align:center}
+  .contact h2::after{margin-inline:auto}
+  .contact p{color:var(--muted);margin-bottom:24px}
+  .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:14px}
+  @media(max-width:600px){nav ul{gap:14px;font-size:14px}.hero{padding:60px 0 40px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo">علي كرش</a>
+      <ul>
+        <li><a href="#about">نبذة</a></li>
+        <li><a href="#work">أعمالي</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="badge">مرحباً، أنا</span>
+    <h1><span>علي كرش</span><br>[مسماك الوظيفي هنا]</h1>
+    <p>[جملة قصيرة تعرّف فيها بنفسك وبما تقدمه، مثلاً: أصمم وأبني تجارب رقمية بسيطة وأنيقة.]</p>
+    <div class="btns">
+      <a class="btn primary" href="#work">شاهد أعمالي</a>
+      <a class="btn" href="#contact">تواصل معي</a>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>نبذة عني</h2>
+      <p>[اكتب هنا فقرة قصيرة عن نفسك: من أنت، ماذا تدرس أو تعمل، وما الذي يشغلك واهتماماتك.]</p>
+      <div class="skills">
+        <span>مهارة ١</span>
+        <span>مهارة ٢</span>
+        <span>مهارة ٣</span>
+        <span>مهارة ٤</span>
+        <span>مهارة ٥</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>أعمالي</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">تصميم</span>
+          <h3>اسم المشروع الأول</h3>
+          <p>وصف مختصر للمشروع والدور الذي قمت به والنتيجة.</p>
+          <a class="more" href="#">عرض المشروع ←</a>
+        </article>
+        <article class="card">
+          <span class="tag">تطوير</span>
+          <h3>اسم المشروع الثاني</h3>
+          <p>وصف مختصر للمشروع والدور الذي قمت به والنتيجة.</p>
+          <a class="more" href="#">عرض المشروع ←</a>
+        </article>
+        <article class="card">
+          <span class="tag">أخرى</span>
+          <h3>اسم المشروع الثالث</h3>
+          <p>وصف مختصر للمشروع والدور الذي قمت به والنتيجة.</p>
+          <a class="more" href="#">عرض المشروع ←</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>لنتواصل</h2>
+      <p>عندك فكرة أو مشروع؟ يسعدني أسمعها.</p>
+      <div class="links">
+        <a class="btn primary" href="mailto:you@example.com">راسلني بالبريد</a>
+        <a class="btn" href="https://github.com/alikersh" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> علي كرش. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
